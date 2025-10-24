@@ -49,16 +49,7 @@ const LoginForm = ({ onLogin }) => {
 
   return (
     <Form onSubmit={handleSubmit}>
-      <Form.Group className="mb-3" controlId="formRut">
-        <Form.Label>RUT (Opcional)</Form.Label>
-        <Form.Control
-          type="text"
-          placeholder="Ingresa tu RUT"
-          value={rut}
-          onChange={(e) => setRut(e.target.value)}
-        />
-      </Form.Group>
-
+      
       <Form.Group className="mb-3" controlId="formUsername">
         <Form.Label>Usuario</Form.Label>
         <Form.Control

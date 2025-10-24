@@ -5,10 +5,10 @@ module.exports = function(app) {
   app.use(
     '/StockApiRest',
     createProxyMiddleware({
-      target: process.env.REACT_APP_API_URL || null,
-      changeOrigin: true,
-      secure: false,
-      logLevel: 'debug',
+        target: process.env.REACT_APP_API_URL || null,
+        changeOrigin: true,
+        secure: false,
+        logLevel: 'debug',
     })
   );
 };

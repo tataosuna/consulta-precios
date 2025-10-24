@@ -99,6 +99,7 @@ const HomePage = () => {
       else if (el.webkitRequestFullscreen) el.webkitRequestFullscreen();
       else if (el.msRequestFullscreen) el.msRequestFullscreen();
       document.body.classList.add('fullscreen-mode');
+
     } catch (e) {
       console.warn('Fullscreen not supported', e);
     }
@@ -161,7 +162,7 @@ const HomePage = () => {
                     </div>
                     <div style={{ flex: '1', padding: '24px' }}>
                       <div className="product-name">{displayedProduct.name}</div>
-                      <div className="product-price">{new Intl.NumberFormat('es-CL', { style: 'currency', currency: 'CLP' }).format(displayedProduct.price)}</div>
+                      <div className={`product-price ${popped ? 'pop' : ''}`}>{new Intl.NumberFormat('es-CL', { style: 'currency', currency: 'CLP' }).format(displayedProduct.price)}</div>
                       <div className="product-meta" style={{ marginTop: 12 }}>Volverá a escanear en {countdown}s</div>
                     </div>
                   </div>
